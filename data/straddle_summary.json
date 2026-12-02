@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:29:53-05:00",
+  "updated": "2026-12-02T18:19:39-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
@@ -130,7 +130,7 @@
       }
     },
     "near": {
-      "open": 0,
+      "open": 1,
       "closed": 64,
       "skipped": 0,
       "late_exits": 11,

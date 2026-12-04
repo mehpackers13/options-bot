@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T18:19:39-05:00",
+  "updated": "2026-12-03T20:02:12-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
     "spike": {
-      "open": 0,
+      "open": 1,
       "closed": 19,
       "skipped": 0,
       "late_exits": 3,
@@ -275,76 +275,76 @@
     },
     "control": {
       "open": 9,
-      "closed": 75,
+      "closed": 78,
       "skipped": 0,
       "late_exits": 6,
       "pnl_mid": {
-        "n": 69,
-        "dates": 23,
-        "mean": 0.0361,
-        "median": -0.1183,
+        "n": 72,
+        "dates": 24,
+        "mean": 0.03,
+        "median": -0.1233,
         "win_rate": 0.333,
-        "date_mean": 0.0361,
+        "date_mean": 0.03,
         "ci95": [
-          -0.1132,
-          0.1854
+          -0.1156,
+          0.1756
         ],
-        "t": 0.5
+        "t": 0.43
       },
       "pnl_mid_clean_quotes": {
-        "n": 26,
-        "dates": 17,
-        "mean": -0.1281,
-        "median": -0.1752,
-        "win_rate": 0.192,
-        "date_mean": -0.1361,
+        "n": 27,
+        "dates": 18,
+        "mean": -0.1169,
+        "median": -0.1733,
+        "win_rate": 0.222,
+        "date_mean": -0.1189,
         "ci95": [
-          -0.2343,
-          -0.0379
+          -0.2136,
+          -0.0242
         ],
-        "t": -2.92
+        "t": -2.64
       },
       "pnl_mid_no_event_day": {
-        "n": 69,
-        "dates": 23,
-        "mean": 0.0361,
-        "median": -0.1183,
+        "n": 72,
+        "dates": 24,
+        "mean": 0.03,
+        "median": -0.1233,
         "win_rate": 0.333,
-        "date_mean": 0.0361,
+        "date_mean": 0.03,
         "ci95": [
-          -0.1132,
-          0.1854
+          -0.1156,
+          0.1756
         ],
-        "t": 0.5
+        "t": 0.43
       },
       "pnl_cons": {
-        "n": 69,
-        "dates": 23,
-        "mean": -0.1805,
-        "median": -0.2427,
-        "win_rate": 0.232,
-        "date_mean": -0.1805,
+        "n": 72,
+        "dates": 24,
+        "mean": -0.1836,
+        "median": -0.2432,
+        "win_rate": 0.236,
+        "date_mean": -0.1836,
         "ci95": [
-          -0.3353,
-          -0.0256
+          -0.3328,
+          -0.0344
         ],
-        "t": -2.41
+        "t": -2.54
       },
       "pnl_floor": {
-        "n": 75,
-        "dates": 25,
-        "mean": -0.2859,
-        "median": -0.4599,
-        "win_rate": 0.253,
-        "date_mean": -0.2859,
+        "n": 78,
+        "dates": 26,
+        "mean": -0.2881,
+        "median": -0.4544,
+        "win_rate": 0.256,
+        "date_mean": -0.2881,
         "ci95": [
-          -0.4767,
-          -0.0951
+          -0.4722,
+          -0.104
         ],
-        "t": -3.09
+        "t": -3.22
       },
-      "hit3_rate": 0.7067,
-      "avg_implied_move_pct": 5.4959,
+      "hit3_rate": 0.6923,
+      "avg_implied_move_pct": 5.6042,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 0,
@@ -381,17 +381,17 @@
           "dates": 0
         },
         "none": {
-          "n": 34,
-          "dates": 20,
-          "mean": 0.0752,
-          "median": -0.0978,
+          "n": 37,
+          "dates": 21,
+          "mean": 0.0601,
+          "median": -0.1027,
           "win_rate": 0.324,
-          "date_mean": 0.2027,
+          "date_mean": 0.1877,
           "ci95": [
-            -0.1127,
-            0.518
+            -0.1205,
+            0.4959
           ],
-          "t": 1.34
+          "t": 1.27
         },
         "unknown": {
           "n": 17,

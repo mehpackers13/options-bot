@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:30:38-05:00",
+  "updated": "2026-12-04T22:05:25-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
@@ -275,76 +275,76 @@
     },
     "control": {
       "open": 9,
-      "closed": 78,
+      "closed": 81,
       "skipped": 0,
       "late_exits": 6,
       "pnl_mid": {
-        "n": 72,
-        "dates": 24,
-        "mean": 0.03,
-        "median": -0.1233,
-        "win_rate": 0.333,
-        "date_mean": 0.03,
+        "n": 75,
+        "dates": 25,
+        "mean": 0.0183,
+        "median": -0.1283,
+        "win_rate": 0.32,
+        "date_mean": 0.0183,
         "ci95": [
-          -0.1156,
-          0.1756
+          -0.1267,
+          0.1634
         ],
-        "t": 0.43
+        "t": 0.26
       },
       "pnl_mid_clean_quotes": {
-        "n": 27,
-        "dates": 18,
-        "mean": -0.1169,
-        "median": -0.1733,
-        "win_rate": 0.222,
-        "date_mean": -0.1189,
+        "n": 30,
+        "dates": 19,
+        "mean": -0.1313,
+        "median": -0.1752,
+        "win_rate": 0.2,
+        "date_mean": -0.1264,
         "ci95": [
-          -0.2136,
-          -0.0242
+          -0.2149,
+          -0.0379
         ],
-        "t": -2.64
+        "t": -2.99
       },
       "pnl_mid_no_event_day": {
-        "n": 72,
-        "dates": 24,
-        "mean": 0.03,
-        "median": -0.1233,
-        "win_rate": 0.333,
-        "date_mean": 0.03,
+        "n": 75,
+        "dates": 25,
+        "mean": 0.0183,
+        "median": -0.1283,
+        "win_rate": 0.32,
+        "date_mean": 0.0183,
         "ci95": [
-          -0.1156,
-          0.1756
+          -0.1267,
+          0.1634
         ],
-        "t": 0.43
+        "t": 0.26
       },
       "pnl_cons": {
-        "n": 72,
-        "dates": 24,
-        "mean": -0.1836,
-        "median": -0.2432,
-        "win_rate": 0.236,
-        "date_mean": -0.1836,
+        "n": 75,
+        "dates": 25,
+        "mean": -0.1898,
+        "median": -0.2436,
+        "win_rate": 0.227,
+        "date_mean": -0.1898,
         "ci95": [
-          -0.3328,
-          -0.0344
+          -0.3349,
+          -0.0447
         ],
-        "t": -2.54
+        "t": -2.69
       },
       "pnl_floor": {
-        "n": 78,
-        "dates": 26,
-        "mean": -0.2881,
-        "median": -0.4544,
-        "win_rate": 0.256,
-        "date_mean": -0.2881,
+        "n": 81,
+        "dates": 27,
+        "mean": -0.2963,
+        "median": -0.4599,
+        "win_rate": 0.247,
+        "date_mean": -0.2963,
         "ci95": [
-          -0.4722,
-          -0.104
+          -0.4764,
+          -0.1162
         ],
-        "t": -3.22
+        "t": -3.38
       },
-      "hit3_rate": 0.6923,
-      "avg_implied_move_pct": 5.6042,
+      "hit3_rate": 0.7037,
+      "avg_implied_move_pct": 5.6772,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 0,
@@ -381,17 +381,17 @@
           "dates": 0
         },
         "none": {
-          "n": 37,
-          "dates": 21,
-          "mean": 0.0601,
-          "median": -0.1027,
-          "win_rate": 0.324,
-          "date_mean": 0.1877,
+          "n": 40,
+          "dates": 22,
+          "mean": 0.036,
+          "median": -0.1105,
+          "win_rate": 0.3,
+          "date_mean": 0.1673,
           "ci95": [
-            -0.1205,
-            0.4959
+            -0.1374,
+            0.4721
           ],
-          "t": 1.27
+          "t": 1.14
         },
         "unknown": {
           "n": 17,
@@ -411,5 +411,5 @@
   },
   "skip_reasons": {},
   "verdict_rule": "Positive only with >=30 scored spike trades on >=20 different days, the AFTER-COST (pnl_cons) ci95 above 0, >=30 scored controls, and spike mid mean above the control mid mean. Paper results are never proof.",
-  "weekly_posted": "2026-11-27"
+  "weekly_posted": "2026-12-04"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:18:22.116287Z",
+  "generated_at": "2026-12-15T09:39:32.063116Z",
   "last_scan": "2026-12-12 01:12:15 ET",
   "stats": {
     "total_alerts": 8,
@@ -182,7 +182,7 @@
     "confidence_in_thresholds": "medium",
     "premarket_watchlist": [],
     "summary": "AI analysis unavailable today.",
-    "generated_at": "2026-12-12T06:22:41.200523Z",
+    "generated_at": "2026-12-15T09:39:31.993302Z",
     "alerts_analyzed": 0,
     "rated_alerts": 0,
     "type": "morning"

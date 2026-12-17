@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T22:05:25-05:00",
+  "updated": "2026-12-16T20:55:47-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
     "spike": {
-      "open": 1,
-      "closed": 19,
+      "open": 0,
+      "closed": 20,
       "skipped": 0,
-      "late_exits": 3,
+      "late_exits": 4,
       "pnl_mid": {
         "n": 16,
         "dates": 9,
@@ -61,20 +61,20 @@
         "t": 1.08
       },
       "pnl_floor": {
-        "n": 19,
-        "dates": 10,
-        "mean": 0.0547,
-        "median": 0.037,
-        "win_rate": 0.579,
-        "date_mean": -0.0668,
+        "n": 20,
+        "dates": 11,
+        "mean": 0.0523,
+        "median": 0.0277,
+        "win_rate": 0.6,
+        "date_mean": -0.06,
         "ci95": [
-          -0.2885,
-          0.1548
+          -0.2646,
+          0.1445
         ],
-        "t": -0.67
+        "t": -0.65
       },
-      "hit3_rate": 0.8947,
-      "avg_implied_move_pct": 12.6457,
+      "hit3_rate": 0.9,
+      "avg_implied_move_pct": 12.3681,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 4,
@@ -130,10 +130,10 @@
       }
     },
     "near": {
-      "open": 1,
-      "closed": 64,
+      "open": 0,
+      "closed": 65,
       "skipped": 0,
-      "late_exits": 11,
+      "late_exits": 12,
       "pnl_mid": {
         "n": 53,
         "dates": 18,
@@ -187,20 +187,20 @@
         "t": -1.39
       },
       "pnl_floor": {
-        "n": 64,
-        "dates": 20,
-        "mean": -0.29,
-        "median": -0.3744,
-        "win_rate": 0.266,
-        "date_mean": -0.251,
+        "n": 65,
+        "dates": 21,
+        "mean": -0.2886,
+        "median": -0.3564,
+        "win_rate": 0.262,
+        "date_mean": -0.2486,
         "ci95": [
-          -0.5037,
-          0.0017
+          -0.4884,
+          -0.0087
         ],
-        "t": -2.07
+        "t": -2.16
       },
-      "hit3_rate": 0.7812,
-      "avg_implied_move_pct": 7.6698,
+      "hit3_rate": 0.7846,
+      "avg_implied_move_pct": 7.729,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 5,
@@ -274,10 +274,10 @@
       }
     },
     "control": {
-      "open": 9,
-      "closed": 81,
+      "open": 3,
+      "closed": 90,
       "skipped": 0,
-      "late_exits": 6,
+      "late_exits": 15,
       "pnl_mid": {
         "n": 75,
         "dates": 25,
@@ -331,20 +331,20 @@
         "t": -2.69
       },
       "pnl_floor": {
-        "n": 81,
-        "dates": 27,
-        "mean": -0.2963,
-        "median": -0.4599,
-        "win_rate": 0.247,
-        "date_mean": -0.2963,
+        "n": 90,
+        "dates": 30,
+        "mean": -0.281,
+        "median": -0.4544,
+        "win_rate": 0.256,
+        "date_mean": -0.281,
         "ci95": [
-          -0.4764,
-          -0.1162
+          -0.4424,
+          -0.1196
         ],
-        "t": -3.38
+        "t": -3.56
       },
-      "hit3_rate": 0.7037,
-      "avg_implied_move_pct": 5.6772,
+      "hit3_rate": 0.6889,
+      "avg_implied_move_pct": 5.574,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 0,

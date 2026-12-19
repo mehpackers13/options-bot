@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T20:00:06-05:00",
+  "updated": "2026-12-18T19:54:09-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
     "spike": {
-      "open": 0,
+      "open": 6,
       "closed": 20,
       "skipped": 0,
       "late_exits": 4,
@@ -130,7 +130,7 @@
       }
     },
     "near": {
-      "open": 0,
+      "open": 20,
       "closed": 65,
       "skipped": 0,
       "late_exits": 12,
@@ -274,7 +274,7 @@
       }
     },
     "control": {
-      "open": 6,
+      "open": 9,
       "closed": 90,
       "skipped": 0,
       "late_exits": 15,
@@ -411,5 +411,5 @@
   },
   "skip_reasons": {},
   "verdict_rule": "Positive only with >=30 scored spike trades on >=20 different days, the AFTER-COST (pnl_cons) ci95 above 0, >=30 scored controls, and spike mid mean above the control mid mean. Paper results are never proof.",
-  "weekly_posted": "2026-12-04"
+  "weekly_posted": "2026-12-18"
 }

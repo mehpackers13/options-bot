@@ -14470,3 +14470,4 @@
 [2026-12-22 14:41:45 ET] [INFO]   Checking XBI ...
 [2026-12-22 14:41:47 ET] [INFO]   XBI: no raw signals  (PC=1.13, IV=32.2%, Vol=5,257)
 [2026-12-22 14:41:47 ET] [INFO] Scan complete — 0 alerts fired. 0 signal(s) filtered out. Silence = discipline.
+[2026-12-22 18:57:16 ET] [INFO] GitHub Actions: market closed — skipping scan (schedule ran early/late)

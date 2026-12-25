@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:55:13-05:00",
+  "updated": "2026-12-24T20:49:48-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
@@ -275,76 +275,76 @@
     },
     "control": {
       "open": 15,
-      "closed": 93,
+      "closed": 96,
       "skipped": 0,
       "late_exits": 15,
       "pnl_mid": {
-        "n": 78,
-        "dates": 26,
-        "mean": 0.0031,
-        "median": -0.1312,
-        "win_rate": 0.308,
-        "date_mean": 0.0031,
+        "n": 81,
+        "dates": 27,
+        "mean": 0.0099,
+        "median": -0.1294,
+        "win_rate": 0.321,
+        "date_mean": 0.0099,
         "ci95": [
-          -0.1463,
-          0.1524
+          -0.1298,
+          0.1497
         ],
-        "t": 0.04
+        "t": 0.15
       },
       "pnl_mid_clean_quotes": {
-        "n": 30,
-        "dates": 19,
-        "mean": -0.1313,
+        "n": 32,
+        "dates": 20,
+        "mean": -0.1259,
         "median": -0.1752,
-        "win_rate": 0.2,
-        "date_mean": -0.1264,
+        "win_rate": 0.219,
+        "date_mean": -0.1223,
         "ci95": [
-          -0.2149,
-          -0.0379
+          -0.2063,
+          -0.0382
         ],
-        "t": -2.99
+        "t": -3.03
       },
       "pnl_mid_no_event_day": {
-        "n": 78,
-        "dates": 26,
-        "mean": 0.0031,
-        "median": -0.1312,
-        "win_rate": 0.308,
-        "date_mean": 0.0031,
+        "n": 81,
+        "dates": 27,
+        "mean": 0.0099,
+        "median": -0.1294,
+        "win_rate": 0.321,
+        "date_mean": 0.0099,
         "ci95": [
-          -0.1463,
-          0.1524
+          -0.1298,
+          0.1497
         ],
-        "t": 0.04
+        "t": 0.15
       },
       "pnl_cons": {
-        "n": 78,
-        "dates": 26,
-        "mean": -0.2089,
-        "median": -0.2526,
-        "win_rate": 0.218,
-        "date_mean": -0.2089,
+        "n": 81,
+        "dates": 27,
+        "mean": -0.1994,
+        "median": -0.2498,
+        "win_rate": 0.235,
+        "date_mean": -0.1994,
         "ci95": [
-          -0.3593,
-          -0.0585
+          -0.3391,
+          -0.0596
         ],
-        "t": -2.86
+        "t": -2.93
       },
       "pnl_floor": {
-        "n": 93,
-        "dates": 31,
-        "mean": -0.2897,
-        "median": -0.4599,
-        "win_rate": 0.247,
-        "date_mean": -0.2897,
+        "n": 96,
+        "dates": 32,
+        "mean": -0.279,
+        "median": -0.4544,
+        "win_rate": 0.26,
+        "date_mean": -0.279,
         "ci95": [
-          -0.445,
-          -0.1344
+          -0.4305,
+          -0.1275
         ],
-        "t": -3.81
+        "t": -3.75
       },
-      "hit3_rate": 0.6774,
-      "avg_implied_move_pct": 5.5269,
+      "hit3_rate": 0.6875,
+      "avg_implied_move_pct": 5.4936,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 0,
@@ -381,30 +381,30 @@
           "dates": 0
         },
         "none": {
-          "n": 41,
-          "dates": 23,
-          "mean": 0.0319,
-          "median": -0.1183,
-          "win_rate": 0.293,
-          "date_mean": 0.1543,
+          "n": 43,
+          "dates": 24,
+          "mean": 0.0531,
+          "median": -0.1027,
+          "win_rate": 0.326,
+          "date_mean": 0.1681,
           "ci95": [
-            -0.1438,
-            0.4523
+            -0.1121,
+            0.4483
           ],
-          "t": 1.07
+          "t": 1.24
         },
         "unknown": {
-          "n": 19,
-          "dates": 15,
-          "mean": 0.0217,
-          "median": -0.1413,
-          "win_rate": 0.316,
-          "date_mean": 0.0189,
+          "n": 20,
+          "dates": 16,
+          "mean": 0.0001,
+          "median": -0.1446,
+          "win_rate": 0.3,
+          "date_mean": -0.0079,
           "ci95": [
-            -0.1353,
-            0.1731
+            -0.1861,
+            0.1703
           ],
-          "t": 0.26
+          "t": -0.09
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:23:59.157803Z",
+  "generated_at": "2026-12-28T07:47:00.924502Z",
   "last_scan": "2026-12-25 18:24:37 ET",
   "stats": {
     "total_alerts": 8,
@@ -196,7 +196,7 @@
     "next_week_focus": "N/A",
     "threshold_recommendation": "N/A",
     "full_summary": "AI analysis unavailable this week.",
-    "generated_at": "2026-12-28T05:23:59.103939Z",
+    "generated_at": "2026-12-28T07:47:00.849911Z",
     "alerts_analyzed": 0,
     "rated_alerts": 0,
     "type": "weekly"

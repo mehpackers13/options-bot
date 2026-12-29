@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-24T20:49:48-05:00",
+  "updated": "2026-12-28T23:00:28-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
     "spike": {
-      "open": 6,
-      "closed": 20,
+      "open": 0,
+      "closed": 26,
       "skipped": 0,
       "late_exits": 4,
       "pnl_mid": {
-        "n": 16,
-        "dates": 9,
-        "mean": 0.2118,
-        "median": 0.1333,
-        "win_rate": 0.688,
-        "date_mean": 0.1431,
+        "n": 22,
+        "dates": 10,
+        "mean": 0.1138,
+        "median": 0.0752,
+        "win_rate": 0.591,
+        "date_mean": 0.114,
         "ci95": [
-          0.0721,
-          0.214
+          0.0348,
+          0.1932
         ],
-        "t": 4.56
+        "t": 3.21
       },
       "pnl_mid_clean_quotes": {
-        "n": 8,
-        "dates": 5,
-        "mean": 0.3054,
-        "median": 0.1105,
-        "win_rate": 0.625,
-        "date_mean": 0.1434,
+        "n": 9,
+        "dates": 6,
+        "mean": 0.2255,
+        "median": 0.0525,
+        "win_rate": 0.556,
+        "date_mean": 0.0505,
         "ci95": [
-          -0.0192,
-          0.3061
+          -0.1161,
+          0.2172
         ],
-        "t": 2.26
+        "t": 0.74
       },
       "pnl_mid_no_event_day": {
         "n": 16,
@@ -48,33 +48,33 @@
         "t": 4.56
       },
       "pnl_cons": {
-        "n": 16,
-        "dates": 9,
-        "mean": 0.0841,
-        "median": 0.0092,
-        "win_rate": 0.562,
-        "date_mean": 0.0446,
+        "n": 22,
+        "dates": 10,
+        "mean": -0.0498,
+        "median": -0.0698,
+        "win_rate": 0.455,
+        "date_mean": -0.0005,
         "ci95": [
-          -0.0489,
-          0.1382
+          -0.1159,
+          0.1148
         ],
-        "t": 1.08
+        "t": -0.01
       },
       "pnl_floor": {
-        "n": 20,
-        "dates": 11,
-        "mean": 0.0523,
-        "median": 0.0277,
-        "win_rate": 0.6,
-        "date_mean": -0.06,
+        "n": 26,
+        "dates": 12,
+        "mean": -0.0424,
+        "median": 0.0133,
+        "win_rate": 0.538,
+        "date_mean": -0.0849,
         "ci95": [
-          -0.2646,
-          0.1445
+          -0.2627,
+          0.0929
         ],
-        "t": -0.65
+        "t": -1.04
       },
-      "hit3_rate": 0.9,
-      "avg_implied_move_pct": 12.3681,
+      "hit3_rate": 0.7308,
+      "avg_implied_move_pct": 10.3588,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 4,
@@ -108,17 +108,17 @@
           "dates": 0
         },
         "none": {
-          "n": 4,
-          "dates": 4,
-          "mean": 0.133,
-          "median": 0.1574,
-          "win_rate": 0.75,
-          "date_mean": 0.133,
+          "n": 10,
+          "dates": 5,
+          "mean": -0.0352,
+          "median": -0.0596,
+          "win_rate": 0.5,
+          "date_mean": 0.0769,
           "ci95": [
-            -0.0124,
-            0.2783
+            -0.0334,
+            0.1872
           ],
-          "t": 2.52
+          "t": 1.78
         },
         "unknown": {
           "n": 6,
@@ -130,35 +130,35 @@
       }
     },
     "near": {
-      "open": 20,
-      "closed": 65,
+      "open": 0,
+      "closed": 85,
       "skipped": 0,
       "late_exits": 12,
       "pnl_mid": {
-        "n": 53,
-        "dates": 18,
-        "mean": -0.0045,
-        "median": -0.1192,
-        "win_rate": 0.396,
-        "date_mean": -0.0045,
+        "n": 73,
+        "dates": 19,
+        "mean": 0.0076,
+        "median": -0.0998,
+        "win_rate": 0.425,
+        "date_mean": -0.0022,
         "ci95": [
-          -0.1632,
-          0.1542
+          -0.1527,
+          0.1483
         ],
-        "t": -0.06
+        "t": -0.03
       },
       "pnl_mid_clean_quotes": {
-        "n": 31,
-        "dates": 15,
-        "mean": 0.0446,
-        "median": -0.107,
-        "win_rate": 0.419,
-        "date_mean": 0.0564,
+        "n": 36,
+        "dates": 16,
+        "mean": 0.0032,
+        "median": -0.114,
+        "win_rate": 0.361,
+        "date_mean": 0.037,
         "ci95": [
-          -0.1302,
-          0.2429
+          -0.1279,
+          0.2019
         ],
-        "t": 0.64
+        "t": 0.48
       },
       "pnl_mid_no_event_day": {
         "n": 53,
@@ -174,46 +174,46 @@
         "t": -0.06
       },
       "pnl_cons": {
-        "n": 53,
-        "dates": 18,
-        "mean": -0.1817,
+        "n": 73,
+        "dates": 19,
+        "mean": -0.1774,
         "median": -0.2114,
-        "win_rate": 0.264,
-        "date_mean": -0.111,
+        "win_rate": 0.247,
+        "date_mean": -0.1139,
         "ci95": [
-          -0.2786,
-          0.0566
+          -0.2715,
+          0.0438
         ],
-        "t": -1.39
+        "t": -1.51
       },
       "pnl_floor": {
-        "n": 65,
-        "dates": 21,
-        "mean": -0.2886,
-        "median": -0.3564,
-        "win_rate": 0.262,
-        "date_mean": -0.2486,
+        "n": 85,
+        "dates": 22,
+        "mean": -0.2333,
+        "median": -0.3013,
+        "win_rate": 0.294,
+        "date_mean": -0.2397,
         "ci95": [
-          -0.4884,
-          -0.0087
+          -0.469,
+          -0.0104
         ],
-        "t": -2.16
+        "t": -2.17
       },
-      "hit3_rate": 0.7846,
-      "avg_implied_move_pct": 7.729,
+      "hit3_rate": 0.7647,
+      "avg_implied_move_pct": 6.8146,
       "pnl_mid_by_earnings": {
         "reaction_day": {
-          "n": 5,
-          "dates": 5,
-          "mean": 0.1761,
-          "median": 0.2887,
-          "win_rate": 0.8,
-          "date_mean": 0.1761,
+          "n": 6,
+          "dates": 6,
+          "mean": 0.1725,
+          "median": 0.2214,
+          "win_rate": 0.833,
+          "date_mean": 0.1725,
           "ci95": [
-            -0.1498,
-            0.5021
+            -0.0833,
+            0.4282
           ],
-          "t": 1.38
+          "t": 1.65
         },
         "in_window": {
           "n": 6,
@@ -246,17 +246,17 @@
           "dates": 0
         },
         "none": {
-          "n": 10,
-          "dates": 6,
-          "mean": 0.1373,
-          "median": -0.0132,
-          "win_rate": 0.5,
-          "date_mean": 0.0246,
+          "n": 29,
+          "dates": 7,
+          "mean": 0.0692,
+          "median": -0.0127,
+          "win_rate": 0.483,
+          "date_mean": 0.0259,
           "ci95": [
-            -0.1994,
-            0.2486
+            -0.1595,
+            0.2112
           ],
-          "t": 0.27
+          "t": 0.33
         },
         "unknown": {
           "n": 21,
@@ -275,21 +275,21 @@
     },
     "control": {
       "open": 15,
-      "closed": 96,
+      "closed": 99,
       "skipped": 0,
       "late_exits": 15,
       "pnl_mid": {
-        "n": 81,
-        "dates": 27,
-        "mean": 0.0099,
-        "median": -0.1294,
-        "win_rate": 0.321,
-        "date_mean": 0.0099,
+        "n": 84,
+        "dates": 28,
+        "mean": -0.0041,
+        "median": -0.136,
+        "win_rate": 0.31,
+        "date_mean": -0.0041,
         "ci95": [
-          -0.1298,
-          0.1497
+          -0.1456,
+          0.1373
         ],
-        "t": 0.15
+        "t": -0.06
       },
       "pnl_mid_clean_quotes": {
         "n": 32,
@@ -318,33 +318,33 @@
         "t": 0.15
       },
       "pnl_cons": {
-        "n": 81,
-        "dates": 27,
-        "mean": -0.1994,
-        "median": -0.2498,
-        "win_rate": 0.235,
-        "date_mean": -0.1994,
+        "n": 84,
+        "dates": 28,
+        "mean": -0.2124,
+        "median": -0.2601,
+        "win_rate": 0.226,
+        "date_mean": -0.2124,
         "ci95": [
-          -0.3391,
-          -0.0596
+          -0.3522,
+          -0.0725
         ],
-        "t": -2.93
+        "t": -3.11
       },
       "pnl_floor": {
-        "n": 96,
-        "dates": 32,
-        "mean": -0.279,
-        "median": -0.4544,
-        "win_rate": 0.26,
-        "date_mean": -0.279,
+        "n": 99,
+        "dates": 33,
+        "mean": -0.2906,
+        "median": -0.4599,
+        "win_rate": 0.253,
+        "date_mean": -0.2906,
         "ci95": [
-          -0.4305,
-          -0.1275
+          -0.4372,
+          -0.1441
         ],
-        "t": -3.75
+        "t": -4.04
       },
-      "hit3_rate": 0.6875,
-      "avg_implied_move_pct": 5.4936,
+      "hit3_rate": 0.6768,
+      "avg_implied_move_pct": 5.4514,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 0,
@@ -381,17 +381,17 @@
           "dates": 0
         },
         "none": {
-          "n": 43,
-          "dates": 24,
-          "mean": 0.0531,
-          "median": -0.1027,
-          "win_rate": 0.326,
-          "date_mean": 0.1681,
+          "n": 46,
+          "dates": 25,
+          "mean": 0.0246,
+          "median": -0.1233,
+          "win_rate": 0.304,
+          "date_mean": 0.146,
           "ci95": [
-            -0.1121,
-            0.4483
+            -0.1288,
+            0.4209
           ],
-          "t": 1.24
+          "t": 1.09
         },
         "unknown": {
           "n": 20,

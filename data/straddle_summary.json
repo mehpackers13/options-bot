@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:00:28-05:00",
+  "updated": "2026-12-29T21:14:39-05:00",
   "paper_only": true,
   "question": "Do straddles bought on >=3x stock-volume days make money, and beat random days?",
   "groups": {
@@ -275,76 +275,76 @@
     },
     "control": {
       "open": 15,
-      "closed": 99,
+      "closed": 102,
       "skipped": 0,
       "late_exits": 15,
       "pnl_mid": {
-        "n": 84,
-        "dates": 28,
-        "mean": -0.0041,
-        "median": -0.136,
-        "win_rate": 0.31,
-        "date_mean": -0.0041,
+        "n": 87,
+        "dates": 29,
+        "mean": -0.0131,
+        "median": -0.1413,
+        "win_rate": 0.299,
+        "date_mean": -0.0131,
         "ci95": [
-          -0.1456,
-          0.1373
+          -0.1547,
+          0.1285
         ],
-        "t": -0.06
+        "t": -0.19
       },
       "pnl_mid_clean_quotes": {
-        "n": 32,
-        "dates": 20,
-        "mean": -0.1259,
-        "median": -0.1752,
-        "win_rate": 0.219,
-        "date_mean": -0.1223,
+        "n": 34,
+        "dates": 21,
+        "mean": -0.1339,
+        "median": -0.185,
+        "win_rate": 0.206,
+        "date_mean": -0.1289,
         "ci95": [
-          -0.2063,
-          -0.0382
+          -0.2088,
+          -0.0491
         ],
-        "t": -3.03
+        "t": -3.36
       },
       "pnl_mid_no_event_day": {
-        "n": 81,
-        "dates": 27,
-        "mean": 0.0099,
-        "median": -0.1294,
-        "win_rate": 0.321,
-        "date_mean": 0.0099,
-        "ci95": [
-          -0.1298,
-          0.1497
-        ],
-        "t": 0.15
-      },
-      "pnl_cons": {
         "n": 84,
         "dates": 28,
-        "mean": -0.2124,
-        "median": -0.2601,
-        "win_rate": 0.226,
-        "date_mean": -0.2124,
+        "mean": 0.0001,
+        "median": -0.136,
+        "win_rate": 0.31,
+        "date_mean": 0.0001,
         "ci95": [
-          -0.3522,
-          -0.0725
+          -0.1386,
+          0.1389
         ],
-        "t": -3.11
+        "t": 0.0
+      },
+      "pnl_cons": {
+        "n": 87,
+        "dates": 29,
+        "mean": -0.2177,
+        "median": -0.2862,
+        "win_rate": 0.218,
+        "date_mean": -0.2177,
+        "ci95": [
+          -0.3551,
+          -0.0803
+        ],
+        "t": -3.24
       },
       "pnl_floor": {
-        "n": 99,
-        "dates": 33,
-        "mean": -0.2906,
-        "median": -0.4599,
-        "win_rate": 0.253,
-        "date_mean": -0.2906,
+        "n": 102,
+        "dates": 34,
+        "mean": -0.3014,
+        "median": -0.4697,
+        "win_rate": 0.245,
+        "date_mean": -0.3014,
         "ci95": [
-          -0.4372,
-          -0.1441
+          -0.4468,
+          -0.156
         ],
-        "t": -4.04
+        "t": -4.21
       },
-      "hit3_rate": 0.6768,
-      "avg_implied_move_pct": 5.4514,
+      "hit3_rate": 0.6765,
+      "avg_implied_move_pct": 5.5639,
       "pnl_mid_by_earnings": {
         "reaction_day": {
           "n": 0,
@@ -381,30 +381,30 @@
           "dates": 0
         },
         "none": {
-          "n": 46,
-          "dates": 25,
-          "mean": 0.0246,
-          "median": -0.1233,
-          "win_rate": 0.304,
-          "date_mean": 0.146,
+          "n": 48,
+          "dates": 26,
+          "mean": 0.0126,
+          "median": -0.1288,
+          "win_rate": 0.292,
+          "date_mean": 0.1303,
           "ci95": [
-            -0.1288,
-            0.4209
+            -0.1399,
+            0.4006
           ],
-          "t": 1.09
+          "t": 0.99
         },
         "unknown": {
-          "n": 20,
-          "dates": 16,
-          "mean": 0.0001,
-          "median": -0.1446,
-          "win_rate": 0.3,
-          "date_mean": -0.0079,
+          "n": 21,
+          "dates": 17,
+          "mean": -0.0126,
+          "median": -0.1478,
+          "win_rate": 0.286,
+          "date_mean": -0.0232,
           "ci95": [
-            -0.1861,
-            0.1703
+            -0.2113,
+            0.165
           ],
-          "t": -0.09
+          "t": -0.26
         }
       }
     }

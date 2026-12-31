@@ -14626,3 +14626,4 @@
 [2026-12-30 14:57:31 ET] [INFO]   Checking XBI ...
 [2026-12-30 14:57:32 ET] [INFO]   XBI [put_call_high] filtered — Gate 1 FAIL — volume ratio 1.1x is below the 3x minimum
 [2026-12-30 14:57:34 ET] [INFO] Scan complete — 0 alerts fired. 4 signal(s) filtered out. Silence = discipline.
+[2026-12-30 19:45:16 ET] [INFO] GitHub Actions: market closed — skipping scan (schedule ran early/late)

@@ -14688,3 +14688,6 @@
 [2027-01-01 15:35:39 ET] [INFO]   Checking XBI ...
 [2027-01-01 15:35:39 ET] [INFO]   XBI: no raw signals  (PC=1.54, IV=36.1%, Vol=17,158)
 [2027-01-01 15:35:39 ET] [INFO] Scan complete — 0 alerts fired. 5 signal(s) filtered out. Silence = discipline.
+[2027-01-01 20:07:05 ET] [INFO] 4pm daily summary — 2027-01-01 20:07 ET
+[2027-01-01 20:07:06 ET] [INFO] 4pm daily summary sent to Discord
+[2027-01-01 20:07:06 ET] [INFO] 4pm summary complete
